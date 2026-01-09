@@ -1,0 +1,83 @@
+═══════════════════════════════════════════════════════════════════
+                    LIFE ROADMAP EXAMPLE
+═══════════════════════════════════════════════════════════════════
+
+VISUAL STRUCTURE:
+
+    [Birth] ────→ [Childhood] ────→ [Teenage] ────→ [Adulthood] ────→ [Future]
+     1990           1990-2000         2000-2010       2010-2024         2024+
+       │                 │                 │               │              │
+       │                 │                 │               │              │
+    [City A]        [School]         [University]    [Career]        [Dreams]
+       │                 │                 │               │              │
+       │                 │                 │               │              │
+    [Family]        [Friends]        [Graduation]    [Marriage]      [Goals]
+
+
+PHASE 1: EARLY YEARS (1990-2000)
+  • Born in [Your City]
+  • Family background
+  • Elementary school
+  • Early memories
+
+PHASE 2: GROWING UP (2000-2010)
+  • High school
+  • Discovered interests
+  • Important friendships
+  • Key decisions
+
+PHASE 3: YOUNG ADULTHOOD (2010-2020)
+  • University/College
+  • Graduation
+  • First job
+  • Skills developed
+
+PHASE 4: CURRENT PHASE (2020-2024)
+  • Current role/status
+  • Recent achievements
+  • Active projects
+  • Current goals
+
+PHASE 5: FUTURE VISION (2024+)
+  • Career aspirations
+  • Personal goals
+  • Places to visit
+  • Dreams to achieve
+
+
+COLOR CODING:
+  Blue    = Education milestones
+  Green   = Personal achievements
+  Orange  = Career milestones
+  Purple  = Family/relationships
+  Pink    = Future goals/aspirations
+
+
+SHAPES TO USE:
+  Circles    = Major life events
+  Rectangles = Periods or phases
+  Arrows     = Direction and progression
+  Diamonds   = Important decisions
+  Stars      = Achievements or highlights
+
+
+HOW TO CREATE IN EXCALIDRAW:
+
+1. Draw a horizontal line at the top (this is your timeline)
+2. Add circles at key years: 1990, 2000, 2010, 2020, 2030+
+3. Below each circle, add a rectangle with phase name
+4. Inside each rectangle, add text with key events
+5. Connect phases with arrows showing progression
+6. Use different colors for different life areas
+7. Add side sections for personal life, career, relationships
+8. Export when done!
+
+
+ALTERNATIVE LAYOUTS:
+
+• Vertical Timeline: Past at bottom, future at top
+• Road Map: Winding road with landmarks
+• Mind Map: Center "My Life" with branches
+• Geographic: Show places you've lived
+
+
